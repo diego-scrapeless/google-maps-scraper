@@ -1,0 +1,23 @@
+{
+  "name": "google-maps-scraper",
+  "version": "1.0.0",
+  "description": "Extract Google Maps / local business results as structured JSON via the Scrapeless Scraper API.",
+  "type": "module",
+  "main": "maps-scraper.mjs",
+  "scripts": {
+    "start": "node maps-scraper.mjs"
+  },
+  "engines": {
+    "node": ">=18.3.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "google-maps-scraper",
+    "google-maps-api",
+    "local-seo",
+    "lead-generation",
+    "serp-api",
+    "web-scraping",
+    "scrapeless"
+  ]
+}

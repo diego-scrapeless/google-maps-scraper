@@ -1,0 +1,291 @@
+{
+  "query": "coffee shops in San Francisco",
+  "count": 19,
+  "places": [
+    {
+      "position": 1,
+      "title": "The Coffee Movement",
+      "type": "Coffee shop",
+      "rating": 4.8,
+      "reviews": 610,
+      "reviews_original": "(610)",
+      "price": "$",
+      "phone": "$1–10",
+      "hours": "4.8(610)",
+      "address": "1737 Balboa St",
+      "extensions": [
+        "\"Delicious coffee, kind and attentive baristas, beautiful atmosphere.\""
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Third Wheel Coffee",
+      "type": "Coffee shop",
+      "rating": 4.9,
+      "reviews": 245,
+      "reviews_original": "(245)",
+      "price": "$",
+      "phone": "$1–10",
+      "hours": "4.9(245)",
+      "address": "991 Oak St",
+      "extensions": [
+        "\"Coffee was the right temperature, smooth consistency, and beautiful flavor.\""
+      ]
+    },
+    {
+      "position": 3,
+      "title": "The Coffee Berry SF",
+      "type": "Coffee shop",
+      "rating": 4.9,
+      "reviews": 628,
+      "reviews_original": "(628)",
+      "price": "$",
+      "phone": "$1–10",
+      "hours": "4.9(628)",
+      "address": "1410 Lombard St",
+      "extensions": [
+        "\"The espresso was delicious, and the staff was very friendly and welcoming.\""
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Doppio Coffee & Brunch",
+      "type": "Coffee shop",
+      "rating": 4.8,
+      "reviews": 463,
+      "reviews_original": "(463)",
+      "price": "$",
+      "phone": "$10–20",
+      "hours": "4.8(463)",
+      "address": "1551 Mission St",
+      "extensions": [
+        "\"This is a clean and efficient operation, great service, solid coffee.\""
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Kopê House",
+      "type": "Cafe",
+      "rating": 5,
+      "reviews": 56,
+      "reviews_original": "(56)",
+      "price": "$",
+      "phone": "$1–10",
+      "hours": "5.0(56)",
+      "address": "546 Laguna St",
+      "extensions": [
+        "\"Cappuccino was perfection & the owners are super sweet!!\""
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Sextant Coffee Roasters",
+      "type": "Coffee shop",
+      "rating": 4.4,
+      "reviews": 741,
+      "reviews_original": "(741)",
+      "price": "$",
+      "phone": "$1–10",
+      "hours": "4.4(741)",
+      "address": "1415 Folsom St",
+      "extensions": [
+        "\"Delicious coffee, yummy pastries, and awesome friendly service.\""
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Sightglass Coffee",
+      "type": "Coffee shop",
+      "rating": 4.4,
+      "reviews": 3400,
+      "reviews_original": "(3.4K)",
+      "price": "$",
+      "phone": "$10–20",
+      "hours": "4.4(3.4K)",
+      "address": "270 7th St",
+      "extensions": [
+        "\"Plenty of seating, really friendly staff, and great coffee!\""
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Dandelion Chocolate",
+      "type": "Coffee shop",
+      "rating": 4.7,
+      "reviews": 2700,
+      "reviews_original": "(2.7K)",
+      "price": "$",
+      "phone": "Coffee shop",
+      "hours": "4.7(2.7K)",
+      "address": "740 Valencia St",
+      "extensions": [
+        "\"They have great coffee and make a delicious vegan coffee cake.\""
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Paper Son Coffee",
+      "type": "Coffee shop",
+      "rating": 4.7,
+      "reviews": 182,
+      "reviews_original": "(182)",
+      "price": "$",
+      "phone": "$10–20",
+      "hours": "4.7(182)",
+      "address": "303 2nd St N102",
+      "extensions": [
+        "\"Super friendly baristas, delicious coffee, fun vibe.\""
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Four Barrel Coffee",
+      "type": "Coffee shop",
+      "rating": 4.5,
+      "reviews": 2700,
+      "reviews_original": "(2.7K)",
+      "price": "$",
+      "phone": "$10–20",
+      "hours": "4.5(2.7K)",
+      "address": "375 Valencia St",
+      "extensions": [
+        "Sophisticated drip coffee drinks & more"
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Scullery",
+      "type": "Coffee shop",
+      "rating": 4.7,
+      "reviews": 593,
+      "reviews_original": "(593)",
+      "price": "$",
+      "phone": "$1–20",
+      "hours": "4.7(593)",
+      "address": "687 Geary St",
+      "extensions": [
+        "\"Excellent coffee with smooth flavor and consistent quality.\""
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Hey Neighbor Cafe",
+      "type": "Coffee shop",
+      "rating": 4.5,
+      "reviews": 172,
+      "reviews_original": "(172)",
+      "price": "$",
+      "phone": "$1–10",
+      "hours": "4.5(172)",
+      "address": "2 Burrows St",
+      "extensions": [
+        "\"What  a cool place with amazing service and beautiful coffee and tea.\""
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Delah Coffee",
+      "type": "Coffee shop",
+      "rating": 4.6,
+      "reviews": 1200,
+      "reviews_original": "(1.2K)",
+      "price": "$",
+      "phone": "$10–20",
+      "hours": "4.6(1.2K)",
+      "address": "370 4th St",
+      "extensions": [
+        "\"Great atmosphere, amazing coffee, and helpful, friendly staff.\""
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Verve Coffee Roasters",
+      "type": "Coffee shop",
+      "rating": 4.4,
+      "reviews": 870,
+      "reviews_original": "(870)",
+      "price": "$",
+      "phone": "$1–20",
+      "hours": "4.4(870)",
+      "address": "2101 Market St",
+      "extensions": [
+        "\"Lots of varied seating in a clean comfy atmosphere for relaxing or working.\""
+      ]
+    },
+    {
+      "position": 16,
+      "title": "The Buena Vista",
+      "type": "Bar",
+      "rating": 4.6,
+      "reviews": 8200,
+      "reviews_original": "(8.2K)",
+      "price": "$",
+      "phone": "9 AM",
+      "hours": "Opens soon",
+      "address": "2765 Hyde St",
+      "extensions": [
+        "\"Great view, prompt service, excellent adult coffee, I can keep going.\""
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Golden Goat Coffee",
+      "type": "Cafe",
+      "rating": 4.8,
+      "reviews": 434,
+      "reviews_original": "(434)",
+      "price": "$",
+      "phone": "$1–10",
+      "hours": "4.8(434)",
+      "address": "599 3rd St #100",
+      "extensions": [
+        "\"Friendly and helpful staff, fun decor, excellent coffee and pastries.\""
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Saint Frank Coffee",
+      "type": "Coffee shop",
+      "rating": 4.5,
+      "reviews": 1400,
+      "reviews_original": "(1.4K)",
+      "price": "$",
+      "phone": "$10–20",
+      "hours": "4.5(1.4K)",
+      "address": "2340 Polk St",
+      "extensions": [
+        "\"Cute spot, top notch coffee and amazing baristas... Awful wifi.\""
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Telescope Coffee",
+      "type": "Coffee shop",
+      "rating": 4.6,
+      "reviews": 294,
+      "reviews_original": "(294)",
+      "price": "$",
+      "phone": "$10–20",
+      "hours": "4.6(294)",
+      "address": "345 6th St",
+      "extensions": [
+        "\"The baristas were welcoming and gave fantastic recommendations.\""
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Flywheel Coffee Roasters",
+      "type": "Coffee shop",
+      "rating": 4.4,
+      "reviews": 1300,
+      "reviews_original": "(1.3K)",
+      "price": "$",
+      "phone": "$1–10",
+      "hours": "4.4(1.3K)",
+      "address": "672 Stanyan St",
+      "extensions": [
+        "\"Exceptional coffee, a good vibe, and super tasty food options.\""
+      ]
+    }
+  ]
+}

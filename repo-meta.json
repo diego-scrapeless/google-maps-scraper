@@ -1,0 +1,39 @@
+{
+  "name": "google-maps-scraper",
+  "description": "Extract Google Maps and local business results as structured JSON via the Scrapeless Scraper API \u2014 ratings, reviews, phone numbers, and hours for local SEO and lead generation.",
+  "homepage": "https://www.scrapeless.com/en/product/scraping-api",
+  "topics": [
+    "google-maps-scraper",
+    "google-maps-api",
+    "local-seo",
+    "lead-generation",
+    "serp-api",
+    "business-data",
+    "web-scraping",
+    "scrapeless"
+  ],
+  "license": "MIT",
+  "related_product": "scraping-api",
+  "use_case": "Local lead generation and local SEO tracking from the Google local pack",
+  "target_keywords": [
+    "google maps scraper",
+    "scrape google maps",
+    "google maps data extraction",
+    "local pack scraper",
+    "google maps lead generation"
+  ],
+  "blog_links": [
+    "https://www.scrapeless.com/en/blog/google-maps-lead-generation-scrapeless-2026",
+    "https://www.scrapeless.com/en/blog/scrape-google-maps-mcp",
+    "https://www.scrapeless.com/en/blog/best-google-maps-extractors-2026",
+    "https://www.scrapeless.com/en/blog/scrape-google-maps-legal"
+  ],
+  "verified": {
+    "date": "2026-08-11",
+    "surface": "scraper.google.search with tbm=lcl",
+    "evidence": "python 2 pages -> 40 unique places; node 1 page -> 19 unique places; both fixtures committed under results/"
+  },
+  "disposition": "supersedes-existing",
+  "supersedes": "https://github.com/PedriniCarbelini/scrapeless-google-maps-scraper",
+  "rationale": "Same actor and same tbm=lcl in both languages already exists there as a ~25-line raw-JSON dump. This version adds start-offset pagination, cross-page dedup, CSV export, retry on the API's sporadic 400s, documented empty fields, and committed fixtures. Publish as a replacement for that repo (or open as a PR against it) rather than as a third Google Maps repo."
+}
