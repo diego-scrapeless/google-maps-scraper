@@ -1,6 +1,6 @@
 {
   "query": "plumbers in Austin, TX",
-  "count": 40,
+  "count": 37,
   "places": [
     {
       "position": 1,
@@ -11,10 +11,11 @@
       "reviews_original": "(18K)",
       "price": "$",
       "phone": "(512) 690-4935",
+      "phone_note": null,
       "hours": "Open 24 hours",
       "address": "25+ years in business · Austin, TX",
       "extensions": [
-        "Onsite services"
+        "\"He installed my new water heater and helped unclog my sink pipes.\""
       ]
     },
     {
@@ -26,44 +27,15 @@
       "reviews_original": "(2.9K)",
       "price": "$",
       "phone": "(512) 222-6029",
+      "phone_note": null,
       "hours": "Open 24 hours",
       "address": "10+ years in business · Austin, TX",
       "extensions": [
-        "\"Drew and Armando did an amazing job fixing a tricky leak on short notice.\""
+        "Onsite services"
       ]
     },
     {
       "position": 3,
-      "title": "Beyond Wow Plumbing & Drains",
-      "type": "Plumber",
-      "rating": 4.9,
-      "reviews": 2600,
-      "reviews_original": "(2.6K)",
-      "price": "$",
-      "phone": "Closes 6 PM",
-      "hours": "Open",
-      "address": "45+ years in business · Austin, TX",
-      "extensions": [
-        "\"Andrew came out on time and fixed my plumbing issue quickly.\""
-      ]
-    },
-    {
-      "position": 4,
-      "title": "Rooter-Man Plumbing Austin TX",
-      "type": "Plumber",
-      "rating": 4.9,
-      "reviews": 1200,
-      "reviews_original": "(1.2K)",
-      "price": "$",
-      "phone": "Closes 6 PM",
-      "hours": "Open",
-      "address": "10+ years in business · Austin, TX",
-      "extensions": [
-        "\"He did a great job assessing and fixing my plumbing issue.\""
-      ]
-    },
-    {
-      "position": 5,
       "title": "Reliant Plumbing - Austin",
       "type": "Plumber",
       "rating": 4.7,
@@ -71,81 +43,39 @@
       "reviews_original": "(1.6K)",
       "price": "$",
       "phone": "(512) 675-4220",
+      "phone_note": null,
       "hours": "Open 24 hours",
       "address": "10+ years in business · Austin, TX",
       "extensions": [
-        "\"Ray arrived early, found the leak, and fixed it in just a couple of hours.\""
+        "\"They arrived quickly and were in and out real fast having fixed the sink.\""
       ]
     },
     {
-      "position": 6,
-      "title": "Plumb & Order",
+      "position": 4,
+      "title": "Beyond Wow Plumbing & Drains",
       "type": "Plumber",
-      "rating": 5,
-      "reviews": 314,
-      "reviews_original": "(314)",
+      "rating": 4.9,
+      "reviews": 2600,
+      "reviews_original": "(2.6K)",
       "price": "$",
-      "phone": "Closes 5 PM",
-      "hours": "Open",
-      "address": "5+ years in business",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
+      "address": "45+ years in business · Austin, TX",
       "extensions": [
-        "\"They finished all the work before noon and left the site clean and tidy.\""
+        "\"Andrew and Fletcher were extremely detailed and fixed my sink drain fast!\""
       ]
     },
     {
-      "position": 7,
-      "title": "Plumb Masters, Inc.",
-      "type": "Plumber",
-      "rating": 4.8,
-      "reviews": 444,
-      "reviews_original": "(444)",
-      "price": "$",
-      "phone": "(512) 960-0044",
-      "hours": "Open 24 hours",
-      "address": "10+ years in business",
-      "extensions": [
-        "\"We had water remediation come and dry everything out.\""
-      ]
-    },
-    {
-      "position": 8,
-      "title": "Blue Dragon Plumbing, LLC",
-      "type": "Plumber",
-      "rating": 4.8,
-      "reviews": 104,
-      "reviews_original": "(104)",
-      "price": "$",
-      "phone": "Closes 5 PM",
-      "hours": "Open",
-      "address": "15+ years in business · Austin, TX",
-      "extensions": [
-        "\"Gilbert did a great job,  professional and reasonable.\""
-      ]
-    },
-    {
-      "position": 9,
-      "title": "Austin's Greatest Plumbing",
-      "type": "Plumber",
-      "rating": 5,
-      "reviews": 301,
-      "reviews_original": "(301)",
-      "price": "$",
-      "phone": "(512) 377-9919",
-      "hours": "Open 24 hours",
-      "address": "30+ years in business · Austin, TX",
-      "extensions": [
-        "\"He was quick, efficient, and cleaned up excess water after the job was done.\""
-      ]
-    },
-    {
-      "position": 10,
+      "position": 5,
       "title": "Clarke Kent Plumbing",
       "type": "Plumber",
       "rating": 4.5,
-      "reviews": 600,
-      "reviews_original": "(600)",
+      "reviews": 602,
+      "reviews_original": "(602)",
       "price": "$",
       "phone": "(512) 477-2200",
+      "phone_note": null,
       "hours": "Open 24 hours",
       "address": "40+ years in business · Austin, TX",
       "extensions": [
@@ -153,37 +83,39 @@
       ]
     },
     {
-      "position": 11,
-      "title": "Proven Plumbing & Air",
-      "type": "Plumber",
-      "rating": 4.9,
-      "reviews": 3100,
-      "reviews_original": "(3.1K)",
-      "price": "$",
-      "phone": "Closes 6 PM",
-      "hours": "Open",
-      "address": "7+ years in business · Cedar Park, TX",
-      "extensions": [
-        "\"Two plumbers showed up and got the job done in two hours, same day service!\""
-      ]
-    },
-    {
-      "position": 12,
-      "title": "Austin Plumbery",
+      "position": 6,
+      "title": "Plumb Masters, Inc.",
       "type": "Plumber",
       "rating": 4.8,
-      "reviews": 227,
-      "reviews_original": "(227)",
+      "reviews": 444,
+      "reviews_original": "(444)",
       "price": "$",
-      "phone": "Closes 6 PM",
-      "hours": "Open",
+      "phone": "(512) 960-0044",
+      "phone_note": null,
+      "hours": "Open 24 hours",
       "address": "10+ years in business",
       "extensions": [
-        "\"Joe was prompt, identified the problem quickly and fixed my leak.\""
+        "\"Had them come back, they found the leak.\""
       ]
     },
     {
-      "position": 13,
+      "position": 7,
+      "title": "Austin's Greatest Plumbing",
+      "type": "Plumber",
+      "rating": 5,
+      "reviews": 307,
+      "reviews_original": "(307)",
+      "price": "$",
+      "phone": "(512) 377-9919",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "30+ years in business · Austin, TX",
+      "extensions": [
+        "\"Gio and EZ came by on short notice and promptly got our faucet replaced.\""
+      ]
+    },
+    {
+      "position": 8,
       "title": "Stan's Heating, Air, Plumbing & Electrical",
       "type": "Plumber",
       "rating": 4.7,
@@ -191,14 +123,15 @@
       "reviews_original": "(6.6K)",
       "price": "$",
       "phone": "(512) 200-7614",
+      "phone_note": null,
       "hours": "Open 24 hours",
       "address": "70+ years in business · Austin, TX",
       "extensions": [
-        "\"He fixed a plumbing emergency very quickly, efficiently & professionally.\""
+        "\"He fixed the leak quickly and installed a shutoff valve per my request.\""
       ]
     },
     {
-      "position": 14,
+      "position": 9,
       "title": "Austin Plumbing",
       "type": "Plumber",
       "rating": 5,
@@ -206,235 +139,27 @@
       "reviews_original": "(16)",
       "price": "$",
       "phone": "(512) 900-4663",
+      "phone_note": null,
       "hours": "Open 24 hours",
       "address": "5+ years in business · Austin, TX",
       "extensions": [
-        "\"Fast response and great drain cleaning service.\""
-      ]
-    },
-    {
-      "position": 15,
-      "title": "Fox Service Company",
-      "type": "Plumber",
-      "rating": 4.8,
-      "reviews": 5500,
-      "reviews_original": "(5.5K)",
-      "price": "$",
-      "phone": "(512) 488-1120",
-      "hours": "Open 24 hours",
-      "address": "50+ years in business · Austin, TX",
-      "extensions": [
-        "\"Marshall was on time and efficiently fixed the leak under our kitchen sink.\""
-      ]
-    },
-    {
-      "position": 16,
-      "title": "Economy Plumbing Services, LLC",
-      "type": "Plumber",
-      "rating": 4.6,
-      "reviews": 597,
-      "reviews_original": "(597)",
-      "price": "$",
-      "phone": "Closes 5:30 PM",
-      "hours": "Open",
-      "address": "10+ years in business · Austin, TX",
-      "extensions": [
-        "\"The plumber came out and fixed my faucet in no time flat.\""
-      ]
-    },
-    {
-      "position": 17,
-      "title": "Austin Area Plumbing",
-      "type": "Plumber",
-      "rating": 4.9,
-      "reviews": 359,
-      "reviews_original": "(359)",
-      "price": "$",
-      "phone": "Closes 5 PM",
-      "hours": "Open",
-      "address": "20+ years in business · Round Rock, TX",
-      "extensions": [
-        "\"Fixed our plumbing problems, quickly efficiently and economically\""
-      ]
-    },
-    {
-      "position": 18,
-      "title": "ABC Home & Commercial - Plumbing Services Department",
-      "type": "Plumber",
-      "rating": 4.9,
-      "reviews": 1100,
-      "reviews_original": "(1.1K)",
-      "price": "$",
-      "phone": "(512) 220-7667",
-      "hours": "Open 24 hours",
-      "address": "75+ years in business · Austin, TX",
-      "extensions": [
-        "\"They were very knowledgeable and  had the leak fixed in about an hour.\""
-      ]
-    },
-    {
-      "position": 19,
-      "title": "Plumbing Outfitters",
-      "type": "Plumber",
-      "rating": 4.9,
-      "reviews": 398,
-      "reviews_original": "(398)",
-      "price": "$",
-      "phone": "Closes 5 PM",
-      "hours": "Open",
-      "address": "3+ years in business · Austin, TX",
-      "extensions": [
-        "\"The plumber was punctual, professional, and efficiently resolved the issue.\""
-      ]
-    },
-    {
-      "position": 20,
-      "title": "Rooterman Plumbing of Austin",
-      "type": "Plumber",
-      "rating": 5,
-      "reviews": 74,
-      "reviews_original": "(74)",
-      "price": "$",
-      "phone": "Closes 7 PM",
-      "hours": "Open",
-      "address": "10+ years in business · Austin, TX",
-      "extensions": [
-        "\"Clean up was excellent, work was efficient and very pleasant conversation!\""
-      ]
-    },
-    {
-      "position": 1,
-      "title": "Excalibur Plumbing",
-      "type": "Excalibur Plumbing",
-      "rating": 4.7,
-      "reviews": 461,
-      "reviews_original": "(461)",
-      "price": "$",
-      "phone": "Closes 5 PM",
-      "hours": "Open",
-      "address": "4.7(461) · Plumber",
-      "extensions": [
-        "Austin, TX Metro - Save on plumbing with our specials & price match guarantee. Learn more Austin, TX Metro."
-      ]
-    },
-    {
-      "position": 2,
-      "title": "1st Home & Commercial Services",
-      "type": "1st Home & Commercial Services",
-      "rating": 4.8,
-      "reviews": 820,
-      "reviews_original": "(820)",
-      "price": "$",
-      "phone": "(512) 967-0175",
-      "hours": "Open 24 hours",
-      "address": "4.8(820) · Plumber",
-      "extensions": [
-        "Serving Austin Since 2009 - Restore your home or business to working order with our expert plumbing and HVAC services."
-      ]
-    },
-    {
-      "position": 4,
-      "title": "Juan & Only Plumber",
-      "type": "Plumber",
-      "rating": 4.9,
-      "reviews": 452,
-      "reviews_original": "(452)",
-      "price": "$",
-      "phone": "Closes 5 PM",
-      "hours": "Open",
-      "address": "Austin, TX",
-      "extensions": [
-        "\"Showed up on time and was able to quickly diagnose my plumbing issue.\""
-      ]
-    },
-    {
-      "position": 5,
-      "title": "Oxford Plumbing",
-      "type": "Plumber",
-      "rating": 4.9,
-      "reviews": 87,
-      "reviews_original": "(87)",
-      "price": "$",
-      "phone": "(512) 542-4056",
-      "hours": "Open 24 hours",
-      "address": "Open 24 hours · (512) 542-4056",
-      "extensions": [
-        "\"Was able to fix our water heater immediately.\""
-      ]
-    },
-    {
-      "position": 6,
-      "title": "Cold Is On The Right Plumbing & Air",
-      "type": "Plumber",
-      "rating": 4.8,
-      "reviews": 294,
-      "reviews_original": "(294)",
-      "price": "$",
-      "phone": "Closes 5 PM",
-      "hours": "Open",
-      "address": "15+ years in business · Austin, TX",
-      "extensions": [
-        "Onsite services"
-      ]
-    },
-    {
-      "position": 7,
-      "title": "Mr. Rooter Plumbing of Austin",
-      "type": "Plumber",
-      "rating": 4.8,
-      "reviews": 725,
-      "reviews_original": "(725)",
-      "price": "$",
-      "phone": "(512) 298-4916",
-      "hours": "Open 24 hours",
-      "address": "10+ years in business · Austin, TX",
-      "extensions": [
-        "\"Celso and Alex arrived on time and worked quickly to unblock a drain.\""
-      ]
-    },
-    {
-      "position": 8,
-      "title": "1st Home & Commercial Services",
-      "type": "Plumber",
-      "rating": 4.8,
-      "reviews": 821,
-      "reviews_original": "(821)",
-      "price": "$",
-      "phone": "(512) 282-7787",
-      "hours": "Open 24 hours",
-      "address": "15+ years in business · Austin, TX",
-      "extensions": [
-        "\"Mike quickly fixed our broken kitchen sink for a fair price!\""
-      ]
-    },
-    {
-      "position": 9,
-      "title": "Moore & More Plumbing, LLC.",
-      "type": "Plumber",
-      "rating": 4.8,
-      "reviews": 274,
-      "reviews_original": "(274)",
-      "price": "$",
-      "phone": "Closes 5 PM",
-      "hours": "Open",
-      "address": "40+ years in business · Austin, TX",
-      "extensions": [
-        "Onsite services not available"
+        "\"Quick, professional and reasonably priced\""
       ]
     },
     {
       "position": 10,
-      "title": "AAA AUGER Plumbing Services",
+      "title": "Rooter-Man Plumbing Austin TX",
       "type": "Plumber",
-      "rating": 4.7,
-      "reviews": 336,
-      "reviews_original": "(336)",
+      "rating": 4.9,
+      "reviews": 1200,
+      "reviews_original": "(1.2K)",
       "price": "$",
-      "phone": "(512) 928-0467",
-      "hours": "Open 24 hours",
-      "address": "60+ years in business · Austin, TX",
+      "phone": null,
+      "phone_note": "Opens 8 AM",
+      "hours": "Closed",
+      "address": "10+ years in business · Austin, TX",
       "extensions": [
-        "\"Replaced my tankless water heater and did a great job.\""
+        "\"Luke and Travis were polite, professional, and fixed the clogged line.\""
       ]
     },
     {
@@ -442,10 +167,11 @@
       "title": "L & P Plumbing, LLC",
       "type": "Plumber",
       "rating": 4.8,
-      "reviews": 172,
-      "reviews_original": "(172)",
+      "reviews": 174,
+      "reviews_original": "(174)",
       "price": "$",
       "phone": "(512) 468-9030",
+      "phone_note": null,
       "hours": "Open 24 hours",
       "address": "7+ years in business · Austin, TX",
       "extensions": [
@@ -454,6 +180,102 @@
     },
     {
       "position": 12,
+      "title": "We Plumb LLC",
+      "type": "Plumber",
+      "rating": 4.9,
+      "reviews": 183,
+      "reviews_original": "(183)",
+      "price": "$",
+      "phone": "(737) 297-5863",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "3+ years in business",
+      "extensions": [
+        "\"Was able to diagnose our pipe issue and repair next day!\""
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Plumb & Order",
+      "type": "Plumber",
+      "rating": 5,
+      "reviews": 317,
+      "reviews_original": "(317)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 8 AM",
+      "hours": "Closed",
+      "address": "5+ years in business",
+      "extensions": [
+        "\"Quick same day arrival and repaired my clogged sink.\""
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Oxford Plumbing",
+      "type": "Plumber",
+      "rating": 4.9,
+      "reviews": 88,
+      "reviews_original": "(88)",
+      "price": "$",
+      "phone": "(512) 542-4056",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "Open 24 hours · (512) 542-4056",
+      "extensions": [
+        "\"Was able to fix our water heater immediately.\""
+      ]
+    },
+    {
+      "position": 15,
+      "title": "ABC Home & Commercial - Plumbing Services Department",
+      "type": "Plumber",
+      "rating": 4.9,
+      "reviews": 1100,
+      "reviews_original": "(1.1K)",
+      "price": "$",
+      "phone": "(512) 220-7667",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "75+ years in business · Austin, TX",
+      "extensions": [
+        "\"Justin arrived and was working on the water heater problem within 2 minutes.\""
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Mr. Rooter Plumbing of Austin",
+      "type": "Plumber",
+      "rating": 4.8,
+      "reviews": 727,
+      "reviews_original": "(727)",
+      "price": "$",
+      "phone": "(512) 298-4916",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "10+ years in business · Austin, TX",
+      "extensions": [
+        "\"Celso and Alex arrived on time and worked quickly to unblock a drain.\""
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Fox Service Company",
+      "type": "Plumber",
+      "rating": 4.8,
+      "reviews": 5600,
+      "reviews_original": "(5.6K)",
+      "price": "$",
+      "phone": "(512) 488-1120",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "50+ years in business · Austin, TX",
+      "extensions": [
+        "\"They were able to replace a failed water heater within a day of diagnosis.\""
+      ]
+    },
+    {
+      "position": 18,
       "title": "BenjaminBL Plumbing",
       "type": "Plumber",
       "rating": 4.9,
@@ -461,6 +283,7 @@
       "reviews_original": "(286)",
       "price": "$",
       "phone": "(512) 265-5642",
+      "phone_note": null,
       "hours": "Open 24 hours",
       "address": "5+ years in business · Austin, TX",
       "extensions": [
@@ -468,114 +291,135 @@
       ]
     },
     {
-      "position": 14,
-      "title": "Ultimate Plumber",
-      "type": "Plumber",
-      "rating": 5,
-      "reviews": 30,
-      "reviews_original": "(30)",
-      "price": "$",
-      "phone": "(512) 828-3835",
-      "hours": "Open 24 hours",
-      "address": "Austin, TX",
-      "extensions": [
-        "\"He took care of my tenants and made sure they were happy!\""
-      ]
-    },
-    {
-      "position": 15,
-      "title": "My Plumber Is A Nerd",
-      "type": "Plumber",
-      "rating": 5,
-      "reviews": 54,
-      "reviews_original": "(54)",
-      "price": "$",
-      "phone": "Closes 5:30 PM",
-      "hours": "Open",
-      "address": "Open · Closes 5:30 PM · (512) 663-1145",
-      "extensions": [
-        "\"He showed up promptly and fixed our clogged shower in no time at all.\""
-      ]
-    },
-    {
-      "position": 16,
-      "title": "Abacus Plumbing, Air Conditioning & Electrical",
+      "position": 19,
+      "title": "AAA AUGER Plumbing Services",
       "type": "Plumber",
       "rating": 4.7,
-      "reviews": 382,
-      "reviews_original": "(382)",
+      "reviews": 336,
+      "reviews_original": "(336)",
       "price": "$",
-      "phone": "(512) 309-1487",
+      "phone": "(512) 928-0467",
+      "phone_note": null,
       "hours": "Open 24 hours",
-      "address": "20+ years in business · Austin, TX",
+      "address": "60+ years in business · Austin, TX",
       "extensions": [
-        "\"Tony was able to come within a day and fixed our plumbing issue right away.\""
-      ]
-    },
-    {
-      "position": 17,
-      "title": "O & M Plumbing Services, Inc.",
-      "type": "Plumber",
-      "rating": 4.9,
-      "reviews": 745,
-      "reviews_original": "(745)",
-      "price": "$",
-      "phone": "Closes 11 PM",
-      "hours": "Open",
-      "address": "10+ years in business · Pflugerville, TX",
-      "extensions": [
-        "\"Andrew our plumber worked hard to make the process quick and painless.\""
-      ]
-    },
-    {
-      "position": 18,
-      "title": "Fast Plumbing LLC",
-      "type": "Plumber",
-      "rating": 4.2,
-      "reviews": 130,
-      "reviews_original": "(130)",
-      "price": "$",
-      "phone": "Online estimates",
-      "hours": "Onsite services",
-      "address": "20+ years in business · Austin, TX",
-      "extensions": [
-        "Onsite services",
-        "Online estimates"
-      ]
-    },
-    {
-      "position": 19,
-      "title": "Pecan Street Plumbing",
-      "type": "Plumber",
-      "rating": 5,
-      "reviews": 133,
-      "reviews_original": "(133)",
-      "price": "$",
-      "phone": "Closes 5 PM",
-      "hours": "Open",
-      "address": "Open · Closes 5 PM · (737) 637-3999",
-      "extensions": [
-        "\"Assessed the situation and gave a perfect solution to our plumbing concerns.\""
+        "\"Replaced my tankless water heater and did a great job.\""
       ]
     },
     {
       "position": 20,
-      "title": "Benjamin Franklin Plumbing of North Austin",
+      "title": "1st Home & Commercial Services",
       "type": "Plumber",
       "rating": 4.8,
-      "reviews": 1300,
-      "reviews_original": "(1.3K)",
+      "reviews": 822,
+      "reviews_original": "(822)",
       "price": "$",
-      "phone": "Online estimates",
-      "hours": "Onsite services",
-      "address": "20+ years in business · Cedar Park, TX",
+      "phone": "(512) 282-7787",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "15+ years in business · Austin, TX",
       "extensions": [
-        "Onsite services",
-        "Online estimates"
+        "\"Mike and Anthony fixed our leaking sink valves in less than an hour!\""
       ]
     },
     {
-      "position": 21,
+      "position": 1,
+      "title": "Blue Dragon Plumbing, LLC",
+      "type": "Plumber",
+      "rating": 4.8,
+      "reviews": 104,
+      "reviews_original": "(104)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 8 AM",
+      "hours": "Closed",
+      "address": "15+ years in business · Austin, TX",
+      "extensions": [
+        "\"Gilbert did a great job,  professional and reasonable.\""
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Austin Plumbery",
+      "type": "Plumber",
+      "rating": 4.8,
+      "reviews": 227,
+      "reviews_original": "(227)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
+      "address": "10+ years in business",
+      "extensions": [
+        "\"Joe was prompt, identified the problem quickly and fixed my leak.\""
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Plumbing Outfitters",
+      "type": "Plumber",
+      "rating": 4.9,
+      "reviews": 402,
+      "reviews_original": "(402)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
+      "address": "3+ years in business · Austin, TX",
+      "extensions": [
+        "\"The plumber was punctual, professional, and efficiently resolved the issue.\""
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Ultimate Plumber",
+      "type": "Plumber",
+      "rating": 5,
+      "reviews": 31,
+      "reviews_original": "(31)",
+      "price": "$",
+      "phone": "(512) 828-3835",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "Austin, TX",
+      "extensions": [
+        "\"He provided a quick, detailed, and reasonable quote without any pressure.\""
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Champion Cooling, Heating & Plumbing",
+      "type": "Plumber",
+      "rating": 4.8,
+      "reviews": 3300,
+      "reviews_original": "(3.3K)",
+      "price": "$",
+      "phone": "(512) 595-3473",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "15+ years in business · Austin, TX",
+      "extensions": [
+        "\"... M. arrived promptly and did a hydrostatic test on my plumbing.\""
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Capital City Plumbing & Drain",
+      "type": "Plumber",
+      "rating": 4.8,
+      "reviews": 103,
+      "reviews_original": "(103)",
+      "price": "$",
+      "phone": "(512) 630-0852",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "15+ years in business",
+      "extensions": [
+        "\"Scheduled the water heater replacement and the work was done in a day.\""
+      ]
+    },
+    {
+      "position": 9,
       "title": "Abacus Plumbing, Air Conditioning, & Electrical",
       "type": "Plumber",
       "rating": 4.8,
@@ -583,25 +427,171 @@
       "reviews_original": "(6K)",
       "price": "$",
       "phone": "(512) 943-7070",
+      "phone_note": null,
       "hours": "Open 24 hours",
       "address": "5+ years in business · Austin, TX",
       "extensions": [
-        "\"He fixed our kitchen sink clog and answered any and all questions we had.\""
+        "\"He spent many hours fixing a drain that was backing up into our house.\""
       ]
     },
     {
-      "position": 22,
+      "position": 10,
       "title": "Magic Plumbing ATX",
       "type": "Plumber",
       "rating": 4.9,
-      "reviews": 167,
-      "reviews_original": "(167)",
+      "reviews": 173,
+      "reviews_original": "(173)",
       "price": "$",
       "phone": "(512) 228-9421",
+      "phone_note": null,
       "hours": "Open 24 hours",
       "address": "5+ years in business · Austin, TX",
       "extensions": [
-        "\"He found a leak and fixed my kitchen sink in less than an hour which helped.\""
+        "\"The plumber was professional, fixed it quickly, and the price was fair.\""
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Abacus Plumbing, Air Conditioning & Electrical",
+      "type": "Plumber",
+      "rating": 4.7,
+      "reviews": 404,
+      "reviews_original": "(404)",
+      "price": "$",
+      "phone": "(512) 309-1487",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "20+ years in business · Austin, TX",
+      "extensions": [
+        "\"They were on time and did a great job of clearing the clog .\""
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Juan & Only Plumber",
+      "type": "Plumber",
+      "rating": 4.9,
+      "reviews": 460,
+      "reviews_original": "(460)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 8 AM",
+      "hours": "Closed",
+      "address": "Austin, TX",
+      "extensions": [
+        "\"They repaired my leak in a day at a very fair price.\""
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Rooterman Plumbing of Austin",
+      "type": "Plumber",
+      "rating": 5,
+      "reviews": 74,
+      "reviews_original": "(74)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 8 AM",
+      "hours": "Closed",
+      "address": "10+ years in business · Austin, TX",
+      "extensions": [
+        "\"Clean up was excellent, work was efficient and very pleasant conversation!\""
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Austin Area Plumbing",
+      "type": "Plumber",
+      "rating": 4.9,
+      "reviews": 363,
+      "reviews_original": "(363)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 8 AM",
+      "hours": "Closed",
+      "address": "20+ years in business · Round Rock, TX",
+      "extensions": [
+        "\"Fixed our plumbing problems, quickly efficiently and economically\""
+      ]
+    },
+    {
+      "position": 15,
+      "title": "A D L Plumbing & Services",
+      "type": "Plumber",
+      "rating": 4.7,
+      "reviews": 50,
+      "reviews_original": "(50)",
+      "price": "$",
+      "phone": "(512) 276-7030",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "15+ years in business",
+      "extensions": [
+        "\"Arnold did a great job repairing our sewer pipe and replacing toilet!\""
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Cold Is On The Right Plumbing & Air",
+      "type": "Plumber",
+      "rating": 4.8,
+      "reviews": 298,
+      "reviews_original": "(298)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 8 AM",
+      "hours": "Closed",
+      "address": "15+ years in business · Austin, TX",
+      "extensions": [
+        "\"They showed up on time, completed the work quickly and cleaned up.\""
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Economy Plumbing Services, LLC",
+      "type": "Plumber",
+      "rating": 4.6,
+      "reviews": 597,
+      "reviews_original": "(597)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 7:30 AM",
+      "hours": "Closed",
+      "address": "10+ years in business · Austin, TX",
+      "extensions": [
+        "\"The plumber came out and fixed my faucet in no time flat.\""
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Roto-Rooter Plumbing & Water Cleanup",
+      "type": "Plumber",
+      "rating": 4.8,
+      "reviews": 3400,
+      "reviews_original": "(3.4K)",
+      "price": "$",
+      "phone": "(512) 255-2505",
+      "phone_note": null,
+      "hours": "Open 24 hours",
+      "address": "90+ years in business · Austin, TX",
+      "extensions": [
+        "\"Barry came in and resolved the kitchen drain issue quickly and cleanly.\""
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Moore & More Plumbing, LLC.",
+      "type": "Plumber",
+      "rating": 4.8,
+      "reviews": 277,
+      "reviews_original": "(277)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 8 AM",
+      "hours": "Closed",
+      "address": "40+ years in business · Austin, TX",
+      "extensions": [
+        "\"My kitchen faucet was leaking and he fixed it in no time.\""
       ]
     }
   ]

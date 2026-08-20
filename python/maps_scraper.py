@@ -34,7 +34,13 @@ REQUEST_TIMEOUT_SECONDS = 180
 # The actor also returns place_id, lsig, thumbnail and gps_coordinates for local
 # results, but leaves them empty — they are dropped here rather than shipped blank.
 # See "Field coverage" in the README.
-CSV_COLUMNS = ("position", "title", "type", "rating", "reviews", "price", "phone", "hours", "address", "extensions")
+CSV_COLUMNS = ("position", "title", "type", "rating", "reviews", "price", "phone", "phone_note",
+               "hours", "address", "extensions")
+
+# The actor sometimes puts opening hours or a service label in `phone`
+# ("Closes 6 PM", "Online estimates"). A value is treated as a phone number only
+# when it carries at least this many digits; anything else moves to `phone_note`.
+MIN_PHONE_DIGITS = 10
 
 
 class ScrapelessError(RuntimeError):
@@ -81,6 +87,15 @@ def _clean(value: Any) -> Any:
     return value.strip() if isinstance(value, str) else value
 
 
+def _split_contact(value: Any) -> dict[str, Any]:
+    """Keep a phone-shaped value in `phone`; route other text to `phone_note`."""
+    if not isinstance(value, str) or not value:
+        return {"phone": value or None, "phone_note": None}
+    if sum(character.isdigit() for character in value) >= MIN_PHONE_DIGITS:
+        return {"phone": value, "phone_note": None}
+    return {"phone": None, "phone_note": value}
+
+
 def normalize_place(place: dict[str, Any]) -> dict[str, Any]:
     """Flatten one place into a stable, whitespace-clean record."""
     return {
@@ -91,7 +106,7 @@ def normalize_place(place: dict[str, Any]) -> dict[str, Any]:
         "reviews": place.get("reviews"),
         "reviews_original": _clean(place.get("reviews_original")),
         "price": _clean(place.get("price")),
-        "phone": _clean(place.get("phone")),
+        **_split_contact(_clean(place.get("phone"))),
         "hours": _clean(place.get("hours")),
         "address": _clean(place.get("address")),
         "extensions": [_clean(item) for item in place.get("extensions") or []],
@@ -125,7 +140,9 @@ def scrape(query: str, pages: int = 1) -> Iterator[dict[str, Any]]:
         fresh = 0
         for place in places:
             record = normalize_place(place)
-            identity = (record["title"], record["phone"])
+            # dedup on the raw contact string, so a row does not become "new"
+            # merely because its non-phone text moved to phone_note
+            identity = (record["title"], record["phone"] or record["phone_note"])
             if identity in seen:
                 continue
             seen.add(identity)

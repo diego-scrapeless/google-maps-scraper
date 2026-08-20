@@ -4,167 +4,194 @@
   "places": [
     {
       "position": 1,
-      "title": "The Coffee Movement",
+      "title": "Third Wheel Coffee",
       "type": "Coffee shop",
-      "rating": 4.8,
-      "reviews": 610,
-      "reviews_original": "(610)",
+      "rating": 4.9,
+      "reviews": 250,
+      "reviews_original": "(250)",
       "price": "$",
-      "phone": "$1–10",
-      "hours": "4.8(610)",
-      "address": "1737 Balboa St",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
+      "address": "991 Oak St",
       "extensions": [
-        "\"Delicious coffee, kind and attentive baristas, beautiful atmosphere.\""
+        "\"My cappuccino was served in a handmade ceramic mug made by the cool owner!\""
       ]
     },
     {
       "position": 2,
-      "title": "Third Wheel Coffee",
-      "type": "Coffee shop",
-      "rating": 4.9,
-      "reviews": 245,
-      "reviews_original": "(245)",
-      "price": "$",
-      "phone": "$1–10",
-      "hours": "4.9(245)",
-      "address": "991 Oak St",
-      "extensions": [
-        "\"Coffee was the right temperature, smooth consistency, and beautiful flavor.\""
-      ]
-    },
-    {
-      "position": 3,
-      "title": "The Coffee Berry SF",
-      "type": "Coffee shop",
-      "rating": 4.9,
-      "reviews": 628,
-      "reviews_original": "(628)",
-      "price": "$",
-      "phone": "$1–10",
-      "hours": "4.9(628)",
-      "address": "1410 Lombard St",
-      "extensions": [
-        "\"The espresso was delicious, and the staff was very friendly and welcoming.\""
-      ]
-    },
-    {
-      "position": 4,
-      "title": "Doppio Coffee & Brunch",
-      "type": "Coffee shop",
-      "rating": 4.8,
-      "reviews": 463,
-      "reviews_original": "(463)",
-      "price": "$",
-      "phone": "$10–20",
-      "hours": "4.8(463)",
-      "address": "1551 Mission St",
-      "extensions": [
-        "\"This is a clean and efficient operation, great service, solid coffee.\""
-      ]
-    },
-    {
-      "position": 5,
-      "title": "Kopê House",
-      "type": "Cafe",
-      "rating": 5,
-      "reviews": 56,
-      "reviews_original": "(56)",
-      "price": "$",
-      "phone": "$1–10",
-      "hours": "5.0(56)",
-      "address": "546 Laguna St",
-      "extensions": [
-        "\"Cappuccino was perfection & the owners are super sweet!!\""
-      ]
-    },
-    {
-      "position": 6,
-      "title": "Sextant Coffee Roasters",
-      "type": "Coffee shop",
-      "rating": 4.4,
-      "reviews": 741,
-      "reviews_original": "(741)",
-      "price": "$",
-      "phone": "$1–10",
-      "hours": "4.4(741)",
-      "address": "1415 Folsom St",
-      "extensions": [
-        "\"Delicious coffee, yummy pastries, and awesome friendly service.\""
-      ]
-    },
-    {
-      "position": 7,
       "title": "Sightglass Coffee",
       "type": "Coffee shop",
       "rating": 4.4,
       "reviews": 3400,
       "reviews_original": "(3.4K)",
       "price": "$",
-      "phone": "$10–20",
-      "hours": "4.4(3.4K)",
+      "phone": null,
+      "phone_note": "Opens 6:30 AM",
+      "hours": "Closed",
       "address": "270 7th St",
       "extensions": [
-        "\"Plenty of seating, really friendly staff, and great coffee!\""
+        "\"We only had coffee and it was the best coffee we’ve ever had in the USA!\""
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Kopê House",
+      "type": "Cafe",
+      "rating": 4.9,
+      "reviews": 60,
+      "reviews_original": "(60)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 8 AM",
+      "hours": "Closed",
+      "address": "546 Laguna St",
+      "extensions": [
+        "\"The House Latte & the Passion Fruit Chocolate Cappuccino are a must try.\""
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Sextant Coffee Roasters",
+      "type": "Coffee shop",
+      "rating": 4.4,
+      "reviews": 741,
+      "reviews_original": "(741)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 7:30 AM",
+      "hours": "Closed",
+      "address": "1415 Folsom St",
+      "extensions": [
+        "\"Delicious coffee, yummy pastries, and awesome friendly service.\""
+      ]
+    },
+    {
+      "position": 5,
+      "title": "The Coffee Movement",
+      "type": "Coffee shop",
+      "rating": 4.8,
+      "reviews": 611,
+      "reviews_original": "(611)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
+      "address": "1737 Balboa St",
+      "extensions": [
+        "\"Some of the most expertly made third wave coffee in SF.\""
+      ]
+    },
+    {
+      "position": 6,
+      "title": "The Coffee Berry SF",
+      "type": "Coffee shop",
+      "rating": 4.9,
+      "reviews": 630,
+      "reviews_original": "(630)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
+      "address": "1410 Lombard St",
+      "extensions": [
+        "\"The cold brew w  cold foam is amazing\nThe berry croissant was perfect!\""
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Origin Lab Coffee & Matcha",
+      "type": "Coffee shop",
+      "rating": 4.7,
+      "reviews": 521,
+      "reviews_original": "(521)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 6 AM",
+      "hours": "Closed",
+      "address": "211 Sutter St",
+      "extensions": [
+        "\"Great staff, good coffee and very nice atmosphere with seating outside\""
       ]
     },
     {
       "position": 8,
-      "title": "Dandelion Chocolate",
+      "title": "Doppio Coffee & Brunch",
       "type": "Coffee shop",
-      "rating": 4.7,
-      "reviews": 2700,
-      "reviews_original": "(2.7K)",
+      "rating": 4.8,
+      "reviews": 468,
+      "reviews_original": "(468)",
       "price": "$",
-      "phone": "Coffee shop",
-      "hours": "4.7(2.7K)",
-      "address": "740 Valencia St",
+      "phone": null,
+      "phone_note": "Opens 6:30 AM",
+      "hours": "Closed",
+      "address": "1551 Mission St",
       "extensions": [
-        "\"They have great coffee and make a delicious vegan coffee cake.\""
+        "\"This is a clean and efficient operation, great service, solid coffee.\""
+      ]
+    },
+    {
+      "position": 9,
+      "title": "CoffeeShop | Bakery + Micro-Roastery",
+      "type": "Coffee shop",
+      "rating": 4.4,
+      "reviews": 221,
+      "reviews_original": "(221)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
+      "address": "900 22nd St",
+      "extensions": [
+        "\"Great local coffee roasters, matcha, and delicious pastries!\""
       ]
     },
     {
       "position": 10,
-      "title": "Paper Son Coffee",
-      "type": "Coffee shop",
-      "rating": 4.7,
-      "reviews": 182,
-      "reviews_original": "(182)",
-      "price": "$",
-      "phone": "$10–20",
-      "hours": "4.7(182)",
-      "address": "303 2nd St N102",
-      "extensions": [
-        "\"Super friendly baristas, delicious coffee, fun vibe.\""
-      ]
-    },
-    {
-      "position": 11,
       "title": "Four Barrel Coffee",
       "type": "Coffee shop",
       "rating": 4.5,
       "reviews": 2700,
       "reviews_original": "(2.7K)",
       "price": "$",
-      "phone": "$10–20",
-      "hours": "4.5(2.7K)",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
       "address": "375 Valencia St",
       "extensions": [
-        "Sophisticated drip coffee drinks & more"
+        "\"Great coffee, friendly staff, wonderful pastries.\""
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Better Half Coffee",
+      "type": "Coffee shop",
+      "rating": 4.9,
+      "reviews": 119,
+      "reviews_original": "(119)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 8 AM Wed",
+      "hours": "Closed",
+      "address": "1448 Pacific Ave",
+      "extensions": [
+        "\"The Americano was smooth and tasteful and the seasonal latte was delicious.\""
       ]
     },
     {
       "position": 12,
-      "title": "Scullery",
+      "title": "Delah Coffee",
       "type": "Coffee shop",
-      "rating": 4.7,
-      "reviews": 593,
-      "reviews_original": "(593)",
+      "rating": 4.6,
+      "reviews": 1200,
+      "reviews_original": "(1.2K)",
       "price": "$",
-      "phone": "$1–20",
-      "hours": "4.7(593)",
-      "address": "687 Geary St",
+      "phone": null,
+      "phone_note": "Opens 6 AM",
+      "hours": "Closed",
+      "address": "370 4th St",
       "extensions": [
-        "\"Excellent coffee with smooth flavor and consistent quality.\""
+        "\"Great atmosphere with good flavors although the coffees are a bit expensive.\""
       ]
     },
     {
@@ -175,8 +202,9 @@
       "reviews": 172,
       "reviews_original": "(172)",
       "price": "$",
-      "phone": "$1–10",
-      "hours": "4.5(172)",
+      "phone": null,
+      "phone_note": "Opens 7:30 AM",
+      "hours": "Closed",
       "address": "2 Burrows St",
       "extensions": [
         "\"What  a cool place with amazing service and beautiful coffee and tea.\""
@@ -184,62 +212,50 @@
     },
     {
       "position": 14,
-      "title": "Delah Coffee",
+      "title": "Dandelion Chocolate",
       "type": "Coffee shop",
-      "rating": 4.6,
-      "reviews": 1200,
-      "reviews_original": "(1.2K)",
+      "rating": 4.7,
+      "reviews": 2700,
+      "reviews_original": "(2.7K)",
       "price": "$",
-      "phone": "$10–20",
-      "hours": "4.6(1.2K)",
-      "address": "370 4th St",
+      "phone": null,
+      "phone_note": "Opens 7:30 AM",
+      "hours": "Closed",
+      "address": "740 Valencia St",
       "extensions": [
-        "\"Great atmosphere, amazing coffee, and helpful, friendly staff.\""
+        "\"Came in for a morning coffee break and they did not disappoint.\""
       ]
     },
     {
-      "position": 15,
+      "position": 16,
       "title": "Verve Coffee Roasters",
       "type": "Coffee shop",
       "rating": 4.4,
       "reviews": 870,
       "reviews_original": "(870)",
       "price": "$",
-      "phone": "$1–20",
-      "hours": "4.4(870)",
+      "phone": null,
+      "phone_note": "Opens 6:30 AM",
+      "hours": "Closed",
       "address": "2101 Market St",
       "extensions": [
-        "\"Lots of varied seating in a clean comfy atmosphere for relaxing or working.\""
-      ]
-    },
-    {
-      "position": 16,
-      "title": "The Buena Vista",
-      "type": "Bar",
-      "rating": 4.6,
-      "reviews": 8200,
-      "reviews_original": "(8.2K)",
-      "price": "$",
-      "phone": "9 AM",
-      "hours": "Opens soon",
-      "address": "2765 Hyde St",
-      "extensions": [
-        "\"Great view, prompt service, excellent adult coffee, I can keep going.\""
+        "\"Fantastic cappuccino, friendly staff, great location.\""
       ]
     },
     {
       "position": 17,
-      "title": "Golden Goat Coffee",
-      "type": "Cafe",
-      "rating": 4.8,
-      "reviews": 434,
-      "reviews_original": "(434)",
+      "title": "Scullery",
+      "type": "Coffee shop",
+      "rating": 4.7,
+      "reviews": 594,
+      "reviews_original": "(594)",
       "price": "$",
-      "phone": "$1–10",
-      "hours": "4.8(434)",
-      "address": "599 3rd St #100",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
+      "address": "687 Geary St",
       "extensions": [
-        "\"Friendly and helpful staff, fun decor, excellent coffee and pastries.\""
+        "\"The burnt caramel latte here is maybe the best latte I've ever had!\""
       ]
     },
     {
@@ -250,8 +266,9 @@
       "reviews": 1400,
       "reviews_original": "(1.4K)",
       "price": "$",
-      "phone": "$10–20",
-      "hours": "4.5(1.4K)",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
       "address": "2340 Polk St",
       "extensions": [
         "\"Cute spot, top notch coffee and amazing baristas... Awful wifi.\""
@@ -259,32 +276,34 @@
     },
     {
       "position": 19,
-      "title": "Telescope Coffee",
-      "type": "Coffee shop",
-      "rating": 4.6,
-      "reviews": 294,
-      "reviews_original": "(294)",
-      "price": "$",
-      "phone": "$10–20",
-      "hours": "4.6(294)",
-      "address": "345 6th St",
-      "extensions": [
-        "\"The baristas were welcoming and gave fantastic recommendations.\""
-      ]
-    },
-    {
-      "position": 20,
       "title": "Flywheel Coffee Roasters",
       "type": "Coffee shop",
       "rating": 4.4,
       "reviews": 1300,
       "reviews_original": "(1.3K)",
       "price": "$",
-      "phone": "$1–10",
-      "hours": "4.4(1.3K)",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
       "address": "672 Stanyan St",
       "extensions": [
-        "\"Exceptional coffee, a good vibe, and super tasty food options.\""
+        "\"Great coffee, nice selection of pastries, good seating and friendly service.\""
+      ]
+    },
+    {
+      "position": 20,
+      "title": "SIGNAL Coffee Roasters",
+      "type": "Coffee shop",
+      "rating": 4.6,
+      "reviews": 105,
+      "reviews_original": "(105)",
+      "price": "$",
+      "phone": null,
+      "phone_note": "Opens 7 AM",
+      "hours": "Closed",
+      "address": "2701 Leavenworth St",
+      "extensions": [
+        "\"The pastries and coffee were amazing and they house make all their syrups!\""
       ]
     }
   ]
