@@ -15,6 +15,7 @@ import argparse
 import csv
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -34,13 +35,27 @@ REQUEST_TIMEOUT_SECONDS = 180
 # The actor also returns place_id, lsig, thumbnail and gps_coordinates for local
 # results, but leaves them empty — they are dropped here rather than shipped blank.
 # See "Field coverage" in the README.
-CSV_COLUMNS = ("position", "title", "type", "rating", "reviews", "price", "phone", "phone_note",
-               "hours", "address", "extensions")
+CSV_COLUMNS = (
+    "position",
+    "title",
+    "type",
+    "rating",
+    "reviews",
+    "price",
+    "phone",
+    "hours",
+    "address",
+    "extensions",
+    "phone_note",
+)
 
 # The actor sometimes puts opening hours or a service label in `phone`
-# ("Closes 6 PM", "Online estimates"). A value is treated as a phone number only
-# when it carries at least this many digits; anything else moves to `phone_note`.
-MIN_PHONE_DIGITS = 10
+# ("Closes 6 PM", "Online estimates"). Keep only locale-neutral phone-shaped
+# values there: optional leading +, then Unicode decimal digits,
+# spacing/punctuation, with at least this many digits. Anything else moves to
+# `phone_note`.
+MIN_PHONE_DIGITS = 7
+PHONE_SHAPE = re.compile(r"^\+?[\d\s()./-]+$")
 
 
 class ScrapelessError(RuntimeError):
@@ -91,7 +106,7 @@ def _split_contact(value: Any) -> dict[str, Any]:
     """Keep a phone-shaped value in `phone`; route other text to `phone_note`."""
     if not isinstance(value, str) or not value:
         return {"phone": value or None, "phone_note": None}
-    if sum(character.isdigit() for character in value) >= MIN_PHONE_DIGITS:
+    if PHONE_SHAPE.fullmatch(value) and sum(character.isdigit() for character in value) >= MIN_PHONE_DIGITS:
         return {"phone": value, "phone_note": None}
     return {"phone": None, "phone_note": value}
 

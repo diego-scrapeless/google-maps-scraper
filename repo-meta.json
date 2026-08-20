@@ -29,9 +29,9 @@
     "https://www.scrapeless.com/en/blog/scrape-google-maps-legal"
   ],
   "verified": {
-    "date": "2026-08-11",
+    "date": "2026-08-18",
     "surface": "scraper.google.search with tbm=lcl",
-    "evidence": "python 2 pages -> 40 unique places; node 1 page -> 19 unique places; both fixtures committed under results/"
+    "evidence": "python 2 pages -> 37 unique places and a 37-row CSV fixture; node 1 page -> 19 unique places; separate node live run 2 pages -> 39 unique places; all verified on 2026-08-18, with fixtures committed under results/"
   },
   "disposition": "supersedes-existing",
   "supersedes": "https://github.com/PedriniCarbelini/scrapeless-google-maps-scraper",
